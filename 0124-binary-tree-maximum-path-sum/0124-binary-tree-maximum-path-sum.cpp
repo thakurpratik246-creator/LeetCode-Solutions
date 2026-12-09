@@ -20,7 +20,7 @@ public:
         int leftSum = max(0, helper(root->left)) ;
         int rightSum = max(0, helper(root->right)) ;
         
-        ans = max({leftSum + rightSum + root->val, root->val, ans}) ;
+        ans = max(leftSum + rightSum + root->val, ans) ;
         return max(leftSum, rightSum) + root->val  ;        
     }
 
