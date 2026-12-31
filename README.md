@@ -672,6 +672,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0210-course-schedule-ii](https://github.com/thakurpratik246-creator/LeetCode-Solutions/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/thakurpratik246-creator/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/thakurpratik246-creator/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/thakurpratik246-creator/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
